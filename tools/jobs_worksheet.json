@@ -1,0 +1,373 @@
+{
+ "groups": [
+  {
+   "dir": "낱말",
+   "template": "A simple black and white coloring book illustration of {X} for young children. Thick, clean, uniform black outlines on a pure white background. Cute, round, friendly kawaii style. Single object, centered, the whole object visible with empty margin around it. No shading, no gray, no color, no text, no background scenery, no border.",
+   "size": [
+    1024,
+    1024
+   ],
+   "count": 1,
+   "items": [
+    [
+     "사과",
+     "an apple"
+    ],
+    [
+     "딸기",
+     "a strawberry"
+    ],
+    [
+     "바나나",
+     "a banana"
+    ],
+    [
+     "포도",
+     "a bunch of grapes"
+    ],
+    [
+     "수박",
+     "a watermelon slice"
+    ],
+    [
+     "귤",
+     "a tangerine"
+    ],
+    [
+     "토마토",
+     "a tomato"
+    ],
+    [
+     "당근",
+     "a carrot"
+    ],
+    [
+     "오이",
+     "a cucumber"
+    ],
+    [
+     "가지",
+     "an eggplant"
+    ],
+    [
+     "고구마",
+     "a sweet potato"
+    ],
+    [
+     "버섯",
+     "a mushroom"
+    ],
+    [
+     "배추",
+     "a napa cabbage"
+    ],
+    [
+     "도토리",
+     "an acorn"
+    ],
+    [
+     "빵",
+     "a loaf of bread"
+    ],
+    [
+     "피자",
+     "a slice of pizza"
+    ],
+    [
+     "치즈",
+     "a wedge of Swiss cheese with several round holes"
+    ],
+    [
+     "우유",
+     "a carton of milk"
+    ],
+    [
+     "쿠키",
+     "a round chocolate chip cookie with several chocolate chips on top"
+    ],
+    [
+     "아기",
+     "a baby"
+    ],
+    [
+     "눈사람",
+     "a snowman with a carrot nose, coal eyes, a top hat and a scarf"
+    ],
+    [
+     "풍선",
+     "a balloon"
+    ],
+    [
+     "기차",
+     "a toy train"
+    ],
+    [
+     "비행기",
+     "an airplane"
+    ],
+    [
+     "토끼",
+     "a rabbit"
+    ],
+    [
+     "강아지",
+     "a puppy"
+    ],
+    [
+     "고양이",
+     "a kitten"
+    ],
+    [
+     "곰",
+     "a teddy-like bear"
+    ],
+    [
+     "사자",
+     "a lion"
+    ],
+    [
+     "호랑이",
+     "a tiger"
+    ],
+    [
+     "코끼리",
+     "an elephant"
+    ],
+    [
+     "기린",
+     "a giraffe"
+    ],
+    [
+     "하마",
+     "a hippo"
+    ],
+    [
+     "여우",
+     "a fox"
+    ],
+    [
+     "말",
+     "a horse"
+    ],
+    [
+     "양",
+     "a sheep"
+    ],
+    [
+     "오리",
+     "a duck"
+    ],
+    [
+     "병아리",
+     "a baby chick"
+    ],
+    [
+     "개구리",
+     "a frog"
+    ],
+    [
+     "고래",
+     "a whale"
+    ],
+    [
+     "물고기",
+     "a fish"
+    ],
+    [
+     "새우",
+     "a shrimp"
+    ],
+    [
+     "나비",
+     "a butterfly"
+    ],
+    [
+     "개미",
+     "an ant"
+    ],
+    [
+     "거미",
+     "a spider"
+    ],
+    [
+     "무당벌레",
+     "a ladybug"
+    ],
+    [
+     "자동차",
+     "a toy car"
+    ],
+    [
+     "나무",
+     "a tree"
+    ],
+    [
+     "꽃",
+     "a flower"
+    ],
+    [
+     "별",
+     "a star"
+    ],
+    [
+     "달",
+     "a crescent moon"
+    ],
+    [
+     "산",
+     "a mountain"
+    ],
+    [
+     "무지개",
+     "a rainbow"
+    ],
+    [
+     "집",
+     "a small house"
+    ],
+    [
+     "문",
+     "a door"
+    ],
+    [
+     "책",
+     "a book"
+    ],
+    [
+     "연필",
+     "a pencil"
+    ],
+    [
+     "가방",
+     "a school backpack"
+    ],
+    [
+     "우산",
+     "an umbrella"
+    ],
+    [
+     "모자",
+     "a cap"
+    ],
+    [
+     "바지",
+     "a pair of pants"
+    ],
+    [
+     "신발",
+     "a sneaker"
+    ],
+    [
+     "양말",
+     "a pair of socks"
+    ],
+    [
+     "구두",
+     "a dress shoe"
+    ],
+    [
+     "안경",
+     "a pair of glasses"
+    ],
+    [
+     "컵",
+     "a mug with a handle"
+    ],
+    [
+     "비누",
+     "a bar of soap with a few soap bubbles on it"
+    ],
+    [
+     "공",
+     "a beach ball with curved stripes"
+    ],
+    [
+     "피아노",
+     "a piano"
+    ],
+    [
+     "자전거",
+     "a bicycle"
+    ]
+   ]
+  },
+  {
+   "dir": "캐릭터",
+   "template": "A character sheet showing the same cute {X} mascot in four poses, arranged in a 2x2 grid with clear space between them: waving hello, holding a big pencil, cheering with both arms up, and giving a thumbs up. Black and white coloring book line art, thick clean uniform black outlines, pure white background, round simple kawaii shapes, big head and small body, full body visible in every pose. No shading, no gray, no color, no text, no grid lines.",
+   "size": [
+    1024,
+    1024
+   ],
+   "count": 3,
+   "items": [
+    [
+     "캐릭터",
+     "baby rabbit"
+    ]
+   ]
+  },
+  {
+   "dir": "색칠",
+   "template": "A black and white coloring page for a 5-year-old child: {X}. Thick, clean black outlines, large simple shapes with big empty areas to color in, pure white background. No shading, no gray, no color, no text, no border.",
+   "size": [
+    832,
+    1216
+   ],
+   "count": 1,
+   "items": [
+    [
+     "숲속친구",
+     "a rabbit and a squirrel having a picnic under a big tree"
+    ],
+    [
+     "바다",
+     "a smiling whale and small fish swimming among seaweed"
+    ],
+    [
+     "농장",
+     "a cow, a pig and a chicken in front of a barn"
+    ],
+    [
+     "공주",
+     "a little princess in a big dress standing in front of a castle"
+    ],
+    [
+     "공룡",
+     "a friendly baby dinosaur next to a volcano and palm trees"
+    ],
+    [
+     "우주",
+     "a rocket flying past the moon, stars and a ringed planet"
+    ],
+    [
+     "꽃밭",
+     "a butterfly and a bee flying over large flowers"
+    ],
+    [
+     "생일",
+     "a birthday cake with candles, balloons and gift boxes"
+    ],
+    [
+     "눈오는날",
+     "a snowman with a scarf next to a small house in the snow"
+    ],
+    [
+     "놀이터",
+     "children's playground with a slide, a swing and a sandbox"
+    ]
+   ]
+  }
+ ],
+ "redo_once": {
+  "id": "1112a",
+  "names": [
+   "공",
+   "쿠키",
+   "눈사람",
+   "비누",
+   "컵",
+   "치즈"
+  ]
+ },
+ "character_pick": 2
+}
