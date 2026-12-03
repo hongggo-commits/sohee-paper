@@ -129,7 +129,11 @@ def finish(doc):
             t = trimmed(im.crop(box), 0.03)
             if t:
                 t.save(os.path.join(cdir, name + ".png"))
-    lists = {}
+    lists = {"계절": {}}
+    for g in doc["groups"]:
+        for it in g["items"]:
+            if g["dir"] == "색칠" and len(it) > 2:
+                lists["계절"][it[0]] = it[2]   # 이 달에만 나오는 색칠 그림
     for d in ("낱말", "색칠", "캐릭터"):
         p = os.path.join(OUT, d)
         lists[d] = sorted(f[:-4] for f in os.listdir(p) if f.lower().endswith(".png")) if os.path.isdir(p) else []
@@ -173,7 +177,19 @@ def run_one(server, wf, slots, seeds, prompt, dest, size=None):
             raise RuntimeError("15분이 지나도 끝나지 않았어요")
 
 
+def sync():
+    """시작 전에 깃허브의 최신 프로그램·그림 목록을 받아 옴(Git이 없으면 건너뜀)."""
+    import subprocess
+    try:
+        r = subprocess.run(["git", "-C", ROOT, "pull", "--rebase", "--autostash", "origin", "main"],
+                           capture_output=True, text=True, encoding="utf-8", errors="replace")
+        say("[깃허브] 최신 내용 받기 " + ("완료" if r.returncode == 0 else "실패(그대로 진행): " + (r.stderr or "")[-200:]))
+    except FileNotFoundError:
+        pass
+
+
 def main():
+    sync()
     only = None
     for a in sys.argv[1:]:
         if a == "--test":   # 시험 뽑기: 화풍 확인용 3장
@@ -184,7 +200,8 @@ def main():
     redo_once(doc)
     jobs = []
     for g in doc["groups"]:
-        for name, subject in g["items"]:
+        for it in g["items"]:
+            name, subject = it[0], it[1]
             if only and name not in only:
                 continue
             for n in range(1, g.get("count", 1) + 1):

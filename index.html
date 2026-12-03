@@ -812,6 +812,22 @@ function buildPlay(lv,reduce){
 
 /* ---------- 쪽 만들기 ---------- */
 const POSE = {han:'연필',num:'인사',play:'만세'};
+function pickColor(month){ // 색칠 그림: 한 바퀴를 다 돌기 전에는 같은 그림이 나오지 않음
+  month=month||(new Date().getMonth()+1);
+  const season=ART['계절']||{};
+  const ok=ART_COLOR.filter(n=>!season[n]||season[n].includes(month));
+  const list=ok.length?ok:ART_COLOR;
+  if(!Array.isArray(state.colorSeen))state.colorSeen=(state.recentColor||[]).slice();
+  let pool=list.filter(n=>!state.colorSeen.includes(n));
+  if(!pool.length){ // 한 바퀴 끝: 바로 직전 그림만 피해서 새로 시작
+    const last=state.colorSeen[state.colorSeen.length-1];
+    state.colorSeen=[];
+    pool=list.length>1?list.filter(n=>n!==last):list;
+  }
+  const c=pick(pool);
+  state.colorSeen.push(c);
+  return c;
+}
 function headerHTML(title,area,round,lv){
   const nm=state.name?esc(state.name):'____________';
   return '<div class="hd a-'+area+'"><div class="ic">'+chr(POSE[area],AREAS[area].icon)+'</div><div class="t">'+title+'</div><div class="meta"><b>제 '+round+'회</b><span>'+AREAS[area].label+' '+lv+'단계</span></div></div>'+
@@ -863,9 +879,7 @@ function buildSheet(){
   }
   let color='';
   if(state.pages.color!==false&&ART_COLOR.length){
-    let pool=ART_COLOR.filter(n=>!(state.recentColor||[]).includes(n));
-    if(!pool.length)pool=ART_COLOR;
-    color=pick(pool);
+    color=pickColor();
     pages.push('<div class="hd a-color"><div class="ic">'+chr('인사','🖍️')+'</div><div class="t">색칠 놀이</div><div class="meta"><b>제 '+round+'회</b></div></div>'+
       '<div class="nm"><span>이름: '+(state.name?esc(state.name):'____________')+'</span><span>날짜: ____월 ____일</span></div>'+
       '<div class="inst">좋아하는 색으로 예쁘게 칠해 보세요.</div><div class="colorpg"><img src="그림/색칠/'+color+'.png" alt=""></div>');
@@ -900,7 +914,6 @@ function makeSheet(next){
   }
   const sh=buildSheet();
   state.recent=state.recent.concat(sh.newWords).slice(-40);
-  if(sh.color)state.recentColor=(state.recentColor||[]).concat(sh.color).slice(-Math.min(6,ART_COLOR.length-1));
   state.pending={round:state.round,areas:sh.areas,fb:{},levels:Object.assign({},state.levels),html:sh.html};
   state.lastDate=todayStr();
   state.msg='';
@@ -1053,7 +1066,7 @@ function init(){
   });
 }
 if(typeof document!=='undefined'){init();}
-if(typeof module!=='undefined'){module.exports={WORDS,SENTENCES,JAMO,hasBatchim,classifyWord,buildHan,buildNum,buildPlay,buildSheet,solveMaze,genMaze,HAN_NAMES,NUM_NAMES,PLAY_NAMES,genSudoku,sdkCount,genArrow,genNumPat,AR_DIR,getState:()=>state,setState:s=>{state=s;},defaultState,applyFeedbackCore:null};}
+if(typeof module!=='undefined'){module.exports={WORDS,SENTENCES,JAMO,hasBatchim,classifyWord,buildHan,buildNum,buildPlay,buildSheet,solveMaze,genMaze,HAN_NAMES,NUM_NAMES,PLAY_NAMES,pickColor,genSudoku,sdkCount,genArrow,genNumPat,AR_DIR,getState:()=>state,setState:s=>{state=s;},defaultState,applyFeedbackCore:null};}
 </script>
 </body>
 </html>

@@ -349,11 +349,246 @@
     ],
     [
      "눈오는날",
-     "a snowman with a scarf next to a small house in the snow"
+     "a snowman with a scarf next to a small house in the snow",
+     [
+      12,
+      1,
+      2
+     ]
     ],
     [
      "놀이터",
      "children's playground with a slide, a swing and a sandbox"
+    ],
+    [
+     "크리스마스트리",
+     "a decorated Christmas tree with a star on top, ornaments and gift boxes underneath",
+     [
+      11,
+      12
+     ]
+    ],
+    [
+     "산타썰매",
+     "Santa Claus riding a sleigh pulled by a reindeer over snowy houses",
+     [
+      11,
+      12
+     ]
+    ],
+    [
+     "크리스마스양말",
+     "Christmas stockings hanging over a fireplace with candy canes",
+     [
+      11,
+      12
+     ]
+    ],
+    [
+     "과자집",
+     "a gingerbread house with candy decorations and a gingerbread man",
+     [
+      11,
+      12
+     ]
+    ],
+    [
+     "눈싸움",
+     "two children in winter coats having a snowball fight",
+     [
+      12,
+      1,
+      2
+     ]
+    ],
+    [
+     "펭귄스케이트",
+     "a penguin ice skating on a frozen pond",
+     [
+      12,
+      1,
+      2
+     ]
+    ],
+    [
+     "털모자동물",
+     "a cute bear and a bunny wearing knitted hats and mittens",
+     [
+      12,
+      1,
+      2
+     ]
+    ],
+    [
+     "벚꽃소풍",
+     "a family of rabbits having a picnic under cherry blossom trees",
+     [
+      3,
+      4,
+      5
+     ]
+    ],
+    [
+     "올챙이연못",
+     "a frog on a lily pad with tadpoles in a pond",
+     [
+      3,
+      4,
+      5
+     ]
+    ],
+    [
+     "씨앗심기",
+     "a child watering sprouting flowers in a small garden",
+     [
+      3,
+      4,
+      5
+     ]
+    ],
+    [
+     "모래성",
+     "a sandcastle on the beach with a bucket, shovel and seashells",
+     [
+      6,
+      7,
+      8
+     ]
+    ],
+    [
+     "수박파티",
+     "animal friends eating big slices of watermelon",
+     [
+      6,
+      7,
+      8
+     ]
+    ],
+    [
+     "물놀이",
+     "children splashing in an inflatable pool with a rubber duck",
+     [
+      6,
+      7,
+      8
+     ]
+    ],
+    [
+     "단풍길",
+     "a squirrel collecting acorns under a tree with falling leaves",
+     [
+      9,
+      10,
+      11
+     ]
+    ],
+    [
+     "호박마차",
+     "a big pumpkin and smiling pumpkin lanterns in a field",
+     [
+      9,
+      10
+     ]
+    ],
+    [
+     "판다",
+     "a panda eating bamboo in a bamboo forest"
+    ],
+    [
+     "펭귄가족",
+     "a penguin family standing together on ice"
+    ],
+    [
+     "고양이털실",
+     "a kitten playing with a ball of yarn"
+    ],
+    [
+     "부엉이",
+     "an owl sitting on a tree branch under a crescent moon"
+    ],
+    [
+     "해마산호",
+     "a seahorse and a turtle swimming among coral"
+    ],
+    [
+     "공룡친구들",
+     "three friendly baby dinosaurs playing together"
+    ],
+    [
+     "요정",
+     "a little fairy with butterfly wings sitting on a mushroom"
+    ],
+    [
+     "인어공주",
+     "a little mermaid sitting on a rock with seashells"
+    ],
+    [
+     "드레스토끼",
+     "a bunny wearing a pretty dress and a tiara"
+    ],
+    [
+     "유니콘",
+     "a cute unicorn standing in a meadow with a rainbow"
+    ],
+    [
+     "왕관보석",
+     "a royal crown, a necklace and jewels on a cushion"
+    ],
+    [
+     "빵집",
+     "a cozy bakery counter with bread, croissants and cakes"
+    ],
+    [
+     "아이스크림가게",
+     "an ice cream stand with big ice cream cones"
+    ],
+    [
+     "컵케이크",
+     "three big cupcakes with frosting and sprinkles"
+    ],
+    [
+     "과일바구니",
+     "a basket full of apples, bananas, grapes and strawberries"
+    ],
+    [
+     "꽃다발",
+     "a big bouquet of flowers tied with a ribbon"
+    ],
+    [
+     "목욕시간",
+     "a puppy taking a bubble bath in a bathtub with a rubber duck"
+    ],
+    [
+     "잠자는곰",
+     "a teddy bear sleeping in a bed with a pillow and blanket"
+    ],
+    [
+     "비오는날",
+     "a child with an umbrella and rain boots jumping in puddles"
+    ],
+    [
+     "강아지산책",
+     "a child walking a puppy in a park"
+    ],
+    [
+     "곤충친구들",
+     "a ladybug, a bee, a caterpillar and a snail on big leaves"
+    ],
+    [
+     "기차여행",
+     "a cute steam train with animal passengers going over a bridge"
+    ],
+    [
+     "열기구",
+     "hot air balloons floating over hills and clouds"
+    ],
+    [
+     "돛단배",
+     "a sailboat on the sea with a smiling sun and seagulls"
+    ],
+    [
+     "소방차",
+     "a fire truck with a ladder and a firefighter dog"
     ]
    ]
   }
